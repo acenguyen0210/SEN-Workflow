@@ -14,7 +14,7 @@ Tích hợp CRM · MARKETING · ERP · POS · Workflow · Trợ lý AI - vận h
 
 [🇬🇧 English](./README.en.md)
 
-![Version](https://img.shields.io/badge/version-26.11.7-22c55e)
+![Version](https://img.shields.io/badge/version-26.11.8-22c55e)
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux%20%7C%20Ubuntu-3b82f6)
 ![Electron](https://img.shields.io/badge/Electron-41-47848f?logo=electron&logoColor=white)
 ![React](https://img.shields.io/badge/React-18-61dafb?logo=react&logoColor=white)
@@ -39,13 +39,11 @@ Tích hợp CRM · MARKETING · ERP · POS · Workflow · Trợ lý AI - vận h
 ---
 
 > [!NOTE]
-> ### 📌 Các tính năng & cải tiến chính (v26.11.7):
-> - 🧠 **SEN Harness 2.0 (Kỹ năng, Rào chắn & Tự tối ưu Offline)**: Tích hợp **Harness Studio** trong cấu hình Trợ lý AI gồm 3 Preset vai trò (*Bán hàng & CSKH*, *Kỹ thuật B2B*, *Thư ký riêng của Sếp*), 6 Kỹ năng & 5 Rào chắn bật/tắt 1 chạm, truy xuất tri thức thông minh **BM25 Smart Retrieval** tiết kiệm token, ủy quyền trợ lý chuyên môn 1 tầng, giới hạn token/ngày, bộ **Tự tối ưu Offline (`Propose – Probe – Compose`)** so sánh Trước/Sau không gửi tin thật, **Thư viện bài học** và **Khôi phục phiên bản 1 chạm**.
-> - 🛡️ **Trợ lý AI Tổng (AI Butler Harness 2.0)**: Nâng cấp Native Tool/Function Calling đa nền tảng (OpenAI, Gemini, Claude, DeepSeek, Grok, 9Router), phân loại rủi ro & thẻ phê duyệt thao tác ngoài hệ thống (*HITL Gate*), chống lặp công cụ và tự nén ngữ cảnh hội thoại dài.
-> - 💬 **Sửa lỗi đăng nhập LINE Extension**: Khắc phục tình trạng đóng băng khi đăng nhập LINE, tối ưu QR polling và đồng bộ hình ảnh.
-> - 🌐 **Dịch tin nhắn tự động ngay trong mọi khung chat**: Bổ sung nút **Dịch tin nhắn** kèm **nút bánh răng (`⚙`)** chọn **Ngôn ngữ đích** ngay trong menu `...` (hiển thị tin gốc ở trên, bản dịch ở dưới theo vùng nhìn thấy).
-> - ☁️ **Tự động thiết lập Google Drive Cloud Sync & Responsive UI**: Hỗ trợ `autoSetup` Google OAuth, giới hạn lưu lượng tự động (`setAutoLimits`) và tối ưu giao diện Mobile/Desktop.
-> - 👁️ **AI Vision & Kho kiến thức đa nguồn NotebookLM**: Phân tích ảnh trực tiếp; nạp Word (`.docx`), Excel (`.xlsx`), URL web, Google Docs/Sheets và tự đồng bộ định kỳ.
+> ### 📌 Các tính năng & bản vá mới (v26.11.8):
+> - 📎 **Sửa lỗi gửi, tải & mở file (Zalo, Facebook & Nhân viên Web)**: Khắc phục lỗi gửi file từ hàng đợi/thư viện/Web Employee, sửa triệt để lỗi `403 Forbidden` khi mở file Zalo (`*.zdn.vn`) trên máy Boss lẫn trình duyệt Web bằng luồng tải an toàn qua Boss `/api/media/`.
+> - 🧠 **AI Response Length Control**: Phân loại tình huống hội thoại để điều chỉnh độ dài câu trả lời và văn phong tự nhiên hơn cho Trợ lý AI & AI Butler.
+> - 🛡️ **Bảo mật HTTP/Webhook & Sửa lỗi UI Workflow**: Tăng cường bộ Security Headers đa điểm kết nối và sửa dropdown chọn tài khoản `WorkflowEditor` bị che khuất.
+> - 🔹 **Kế thừa toàn bộ tính năng v26.11.7**: SEN Harness 2.0, AI Butler Harness 2.0, sửa lỗi LINE Chrome Extension, Dịch tin nhắn tự động trong khung chat & Google Drive Auto-Setup.
 
 ---
 
@@ -57,41 +55,41 @@ Tích hợp CRM · MARKETING · ERP · POS · Workflow · Trợ lý AI - vận h
 <tr>
 <td align="center" width="50%">
 
-<a href="https://github.com/acenguyen0210/SEN-Workflow/releases/latest/download/SEN-Workflow-Setup-26.11.7.exe">
-<img src="https://img.shields.io/badge/🪟_Windows_10/11-v26.11.7-0078d4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows" />
+<a href="https://github.com/acenguyen0210/SEN-Workflow/releases/latest/download/SEN-Workflow-Setup-26.11.8.exe">
+<img src="https://img.shields.io/badge/🪟_Windows_10/11-v26.11.8-0078d4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows" />
 </a>
 
-<big><strong>SEN-Workflow-Setup-26.11.7.exe</strong></big>
+<big><strong>SEN-Workflow-Setup-26.11.8.exe</strong></big>
 
 </td>
 <td align="center" width="50%">
 
-<a href="https://github.com/acenguyen0210/SEN-Workflow/releases/latest/download/SEN-Workflow-26.11.7-arm64.dmg">
-<img src="https://img.shields.io/badge/🍎_macOS_M1+-v26.11.7-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Download macOS Apple Silicon" />
+<a href="https://github.com/acenguyen0210/SEN-Workflow/releases/latest/download/SEN-Workflow-26.11.8-arm64.dmg">
+<img src="https://img.shields.io/badge/🍎_macOS_M1+-v26.11.8-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Download macOS Apple Silicon" />
 </a>
 
-<big><strong>SEN-Workflow-26.11.7-arm64.dmg</strong></big>
+<big><strong>SEN-Workflow-26.11.8-arm64.dmg</strong></big>
 
 </td>
 </tr>
 <tr>
 <td align="center" width="50%">
 
-<a href="https://github.com/acenguyen0210/SEN-Workflow/releases/latest/download/SEN-Workflow-26.11.7.AppImage">
-<img src="https://img.shields.io/badge/🐧_Ubuntu_Linux-v26.11.7-e95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Download Ubuntu" />
+<a href="https://github.com/acenguyen0210/SEN-Workflow/releases/latest/download/SEN-Workflow-26.11.8.AppImage">
+<img src="https://img.shields.io/badge/🐧_Ubuntu_Linux-v26.11.8-e95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Download Ubuntu" />
 </a>
 
-<big><strong>SEN-Workflow-26.11.7.AppImage</strong></big><br>
+<big><strong>SEN-Workflow-26.11.8.AppImage</strong></big><br>
 <big>chạy mọi distro - <code>chmod +x</code> là dùng được</big>
 
 </td>
 <td align="center" width="50%">
 
-<a href="https://github.com/acenguyen0210/SEN-Workflow/releases/latest/download/SEN-Workflow-26.11.7.dmg">
-<img src="https://img.shields.io/badge/🍎_macOS_Intel-v26.11.7-555555?style=for-the-badge&logo=apple&logoColor=white" alt="Download macOS Intel" />
+<a href="https://github.com/acenguyen0210/SEN-Workflow/releases/latest/download/SEN-Workflow-26.11.8.dmg">
+<img src="https://img.shields.io/badge/🍎_macOS_Intel-v26.11.8-555555?style=for-the-badge&logo=apple&logoColor=white" alt="Download macOS Intel" />
 </a>
 
-<big><strong>SEN-Workflow-26.11.7.dmg</strong></big>
+<big><strong>SEN-Workflow-26.11.8.dmg</strong></big>
 
 </td>
 </tr>
