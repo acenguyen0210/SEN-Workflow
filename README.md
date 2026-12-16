@@ -14,7 +14,7 @@ Tích hợp CRM · MARKETING · ERP · POS · Workflow · Trợ lý AI - vận h
 
 [🇬🇧 English](./README.en.md)
 
-![Version](https://img.shields.io/badge/version-26.11.8-22c55e)
+![Version](https://img.shields.io/badge/version-26.11.9-22c55e)
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux%20%7C%20Ubuntu-3b82f6)
 ![Electron](https://img.shields.io/badge/Electron-41-47848f?logo=electron&logoColor=white)
 ![React](https://img.shields.io/badge/React-18-61dafb?logo=react&logoColor=white)
@@ -39,11 +39,10 @@ Tích hợp CRM · MARKETING · ERP · POS · Workflow · Trợ lý AI - vận h
 ---
 
 > [!NOTE]
-> ### 📌 Các tính năng & bản vá mới (v26.11.8):
-> - 📎 **Sửa lỗi gửi, tải & mở file (Zalo, Facebook & Nhân viên Web)**: Khắc phục lỗi gửi file từ hàng đợi/thư viện/Web Employee, sửa triệt để lỗi `403 Forbidden` khi mở file Zalo (`*.zdn.vn`) trên máy Boss lẫn trình duyệt Web bằng luồng tải an toàn qua Boss `/api/media/`.
-> - 🧠 **AI Response Length Control**: Phân loại tình huống hội thoại để điều chỉnh độ dài câu trả lời và văn phong tự nhiên hơn cho Trợ lý AI & AI Butler.
-> - 🛡️ **Bảo mật HTTP/Webhook & Sửa lỗi UI Workflow**: Tăng cường bộ Security Headers đa điểm kết nối và sửa dropdown chọn tài khoản `WorkflowEditor` bị che khuất.
-> - 🔹 **Kế thừa toàn bộ tính năng v26.11.7**: SEN Harness 2.0, AI Butler Harness 2.0, sửa lỗi LINE Chrome Extension, Dịch tin nhắn tự động trong khung chat & Google Drive Auto-Setup.
+> ### 📌 Các tính năng & bản vá mới (v26.11.9):
+> - 📡 **Khắc phục triệt để lỗi Zalo & Facebook không nhận tin nhắn dù đang online**: Phát hiện socket treo ngầm (`stale_socket`), tự kết nối lại đa pha không bỏ cuộc, sửa lỗi `ERROR_QUEUE_OVERFLOW` và chống chết E2EE bridge khi mạng chập chờn hoặc sau khi máy ngủ dậy (`powerMonitor` / `networkOnline`).
+> - 💬 **Sửa trạng thái online & proxy nhân viên LINE / WeChat Desktop**: Nhận diện chính xác phiên đang hoạt động trên Boss và định tuyến thao tác qua Relay cho nhân viên.
+> - 🔹 **Kế thừa toàn bộ bản vá v26.11.8 & v26.11.7**: Sửa lỗi gửi/tải/mở file (`403 Forbidden`), AI Response Length Control, Security Headers HTTP/Webhook, SEN Harness 2.0 & AI Butler Harness 2.0.
 
 ---
 
@@ -55,41 +54,41 @@ Tích hợp CRM · MARKETING · ERP · POS · Workflow · Trợ lý AI - vận h
 <tr>
 <td align="center" width="50%">
 
-<a href="https://github.com/acenguyen0210/SEN-Workflow/releases/latest/download/SEN-Workflow-Setup-26.11.8.exe">
-<img src="https://img.shields.io/badge/🪟_Windows_10/11-v26.11.8-0078d4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows" />
+<a href="https://github.com/acenguyen0210/SEN-Workflow/releases/latest/download/SEN-Workflow-Setup-26.11.9.exe">
+<img src="https://img.shields.io/badge/🪟_Windows_10/11-v26.11.9-0078d4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows" />
 </a>
 
-<big><strong>SEN-Workflow-Setup-26.11.8.exe</strong></big>
+<big><strong>SEN-Workflow-Setup-26.11.9.exe</strong></big>
 
 </td>
 <td align="center" width="50%">
 
-<a href="https://github.com/acenguyen0210/SEN-Workflow/releases/latest/download/SEN-Workflow-26.11.8-arm64.dmg">
-<img src="https://img.shields.io/badge/🍎_macOS_M1+-v26.11.8-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Download macOS Apple Silicon" />
+<a href="https://github.com/acenguyen0210/SEN-Workflow/releases/latest/download/SEN-Workflow-26.11.9-arm64.dmg">
+<img src="https://img.shields.io/badge/🍎_macOS_M1+-v26.11.9-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Download macOS Apple Silicon" />
 </a>
 
-<big><strong>SEN-Workflow-26.11.8-arm64.dmg</strong></big>
+<big><strong>SEN-Workflow-26.11.9-arm64.dmg</strong></big>
 
 </td>
 </tr>
 <tr>
 <td align="center" width="50%">
 
-<a href="https://github.com/acenguyen0210/SEN-Workflow/releases/latest/download/SEN-Workflow-26.11.8.AppImage">
-<img src="https://img.shields.io/badge/🐧_Ubuntu_Linux-v26.11.8-e95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Download Ubuntu" />
+<a href="https://github.com/acenguyen0210/SEN-Workflow/releases/latest/download/SEN-Workflow-26.11.9.AppImage">
+<img src="https://img.shields.io/badge/🐧_Ubuntu_Linux-v26.11.9-e95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Download Ubuntu" />
 </a>
 
-<big><strong>SEN-Workflow-26.11.8.AppImage</strong></big><br>
+<big><strong>SEN-Workflow-26.11.9.AppImage</strong></big><br>
 <big>chạy mọi distro - <code>chmod +x</code> là dùng được</big>
 
 </td>
 <td align="center" width="50%">
 
-<a href="https://github.com/acenguyen0210/SEN-Workflow/releases/latest/download/SEN-Workflow-26.11.8.dmg">
-<img src="https://img.shields.io/badge/🍎_macOS_Intel-v26.11.8-555555?style=for-the-badge&logo=apple&logoColor=white" alt="Download macOS Intel" />
+<a href="https://github.com/acenguyen0210/SEN-Workflow/releases/latest/download/SEN-Workflow-26.11.9.dmg">
+<img src="https://img.shields.io/badge/🍎_macOS_Intel-v26.11.9-555555?style=for-the-badge&logo=apple&logoColor=white" alt="Download macOS Intel" />
 </a>
 
-<big><strong>SEN-Workflow-26.11.8.dmg</strong></big>
+<big><strong>SEN-Workflow-26.11.9.dmg</strong></big>
 
 </td>
 </tr>

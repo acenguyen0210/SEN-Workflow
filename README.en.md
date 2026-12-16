@@ -14,7 +14,7 @@ CRM · Marketing · ERP · POS · Workflow · AI Assistant — all in one unifie
 
 [🇻🇳 Tiếng Việt](./README.md)
 
-![Version](https://img.shields.io/badge/version-26.11.8-22c55e)
+![Version](https://img.shields.io/badge/version-26.11.9-22c55e)
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux%20%7C%20Ubuntu-3b82f6)
 ![Electron](https://img.shields.io/badge/Electron-41-47848f?logo=electron&logoColor=white)
 ![React](https://img.shields.io/badge/React-18-61dafb?logo=react&logoColor=white)
@@ -39,11 +39,10 @@ CRM · Marketing · ERP · POS · Workflow · AI Assistant — all in one unifie
 ---
 
 > [!NOTE]
-> ### 📌 Key Fixes & Enhancements (v26.11.8):
-> - 📎 **Reliable File Sending & Downloading (Zalo, Facebook & Web Employee)**: Fixed file upload/send bugs across queue, media library, quick-chat, and browser Web Employee; fixed `403 Forbidden` errors when opening Zalo CDN (`*.zdn.vn`) attachments by using proper domain Referer headers and Boss-proxied `/api/media/` downloads.
-> - 🧠 **AI Response Length Control**: Adaptive conversation tier classification and deterministic formatting/tone polishing for natural AI Assistant & AI Butler replies.
-> - 🛡️ **HTTP/Webhook Security Headers & Workflow UI Fix**: Added strict security headers across relay, API, socket, and webhook endpoints, and fixed the `WorkflowEditor` account picker dropdown clipping.
-> - 🔹 **Includes all v26.11.7 highlights**: SEN Harness 2.0, AI Butler Harness 2.0, LINE Chrome Extension stability fix, Auto In-Chat Translation & Google Drive Auto-Setup.
+> ### 📌 Key Fixes & Enhancements (v26.11.9):
+> - 📡 **Zalo & Facebook Realtime Reliability Fix**: Detects silent/zombie WebSockets (`stale_socket`), enforces multi-phase indefinite reconnects, fixes Facebook MQTT `ERROR_QUEUE_OVERFLOW`, protects the E2EE bridge across network/MQTT blips, and adds main-process watchdogs + wake/online recovery.
+> - 💬 **LINE & WeChat Employee Online Status & Proxy Routing**: Accurately reflects active LINE Extension/QR/Bot & WeChat Desktop sessions on Boss and routes employee proxy actions cleanly.
+> - 🔹 **Includes all v26.11.8 & v26.11.7 highlights**: Reliable file sending & `403` fix, AI Response Length Control, HTTP/Webhook security headers, SEN Harness 2.0 & AI Butler Harness 2.0.
 
 ---
 
@@ -55,41 +54,41 @@ CRM · Marketing · ERP · POS · Workflow · AI Assistant — all in one unifie
 <tr>
 <td align="center" width="50%">
 
-<a href="https://github.com/acenguyen0210/SEN-Workflow/releases/latest/download/SEN-Workflow-Setup-26.11.8.exe">
-<img src="https://img.shields.io/badge/🪟_Windows_10/11-v26.11.8-0078d4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows" />
+<a href="https://github.com/acenguyen0210/SEN-Workflow/releases/latest/download/SEN-Workflow-Setup-26.11.9.exe">
+<img src="https://img.shields.io/badge/🪟_Windows_10/11-v26.11.9-0078d4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows" />
 </a>
 
-<big><strong>SEN-Workflow-Setup-26.11.8.exe</strong></big>
+<big><strong>SEN-Workflow-Setup-26.11.9.exe</strong></big>
 
 </td>
 <td align="center" width="50%">
 
-<a href="https://github.com/acenguyen0210/SEN-Workflow/releases/latest/download/SEN-Workflow-26.11.8-arm64.dmg">
-<img src="https://img.shields.io/badge/🍎_macOS_M1+-v26.11.8-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Download macOS Apple Silicon" />
+<a href="https://github.com/acenguyen0210/SEN-Workflow/releases/latest/download/SEN-Workflow-26.11.9-arm64.dmg">
+<img src="https://img.shields.io/badge/🍎_macOS_M1+-v26.11.9-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Download macOS Apple Silicon" />
 </a>
 
-<big><strong>SEN-Workflow-26.11.8-arm64.dmg</strong></big>
+<big><strong>SEN-Workflow-26.11.9-arm64.dmg</strong></big>
 
 </td>
 </tr>
 <tr>
 <td align="center" width="50%">
 
-<a href="https://github.com/acenguyen0210/SEN-Workflow/releases/latest/download/SEN-Workflow-26.11.8.AppImage">
-<img src="https://img.shields.io/badge/🐧_Ubuntu_Linux-v26.11.8-e95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Download Ubuntu" />
+<a href="https://github.com/acenguyen0210/SEN-Workflow/releases/latest/download/SEN-Workflow-26.11.9.AppImage">
+<img src="https://img.shields.io/badge/🐧_Ubuntu_Linux-v26.11.9-e95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Download Ubuntu" />
 </a>
 
-<big><strong>SEN-Workflow-26.11.8.AppImage</strong></big><br>
+<big><strong>SEN-Workflow-26.11.9.AppImage</strong></big><br>
 <big>works on any distro - <code>chmod +x</code> & run</big>
 
 </td>
 <td align="center" width="50%">
 
-<a href="https://github.com/acenguyen0210/SEN-Workflow/releases/latest/download/SEN-Workflow-26.11.8.dmg">
-<img src="https://img.shields.io/badge/🍎_macOS_Intel-v26.11.8-555555?style=for-the-badge&logo=apple&logoColor=white" alt="Download macOS Intel" />
+<a href="https://github.com/acenguyen0210/SEN-Workflow/releases/latest/download/SEN-Workflow-26.11.9.dmg">
+<img src="https://img.shields.io/badge/🍎_macOS_Intel-v26.11.9-555555?style=for-the-badge&logo=apple&logoColor=white" alt="Download macOS Intel" />
 </a>
 
-<big><strong>SEN-Workflow-26.11.8.dmg</strong></big>
+<big><strong>SEN-Workflow-26.11.9.dmg</strong></big>
 
 </td>
 </tr>
