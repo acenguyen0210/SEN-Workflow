@@ -9,12 +9,12 @@
 # SEN-Workflow
 
 **SEN – Smart Enterprise Network · Connecting Work – Creating Value**<br>
-*Smart enterprise network platform for omnichannel work management and automation (Zalo, Facebook, Telegram, LINE)*<br>
+*Smart enterprise network platform for omnichannel work management and automation (Zalo, Facebook, Telegram, WhatsApp, LINE, WeChat)*<br>
 CRM · Marketing · ERP · POS · Workflow · AI Assistant — all in one unified workspace
 
 [🇻🇳 Tiếng Việt](./README.md)
 
-![Version](https://img.shields.io/badge/version-26.11.10-22c55e)
+![Version](https://img.shields.io/badge/version-26.12.0-22c55e)
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux%20%7C%20Ubuntu-3b82f6)
 ![Electron](https://img.shields.io/badge/Electron-41-47848f?logo=electron&logoColor=white)
 ![React](https://img.shields.io/badge/React-18-61dafb?logo=react&logoColor=white)
@@ -39,11 +39,12 @@ CRM · Marketing · ERP · POS · Workflow · AI Assistant — all in one unifie
 ---
 
 > [!NOTE]
-> ### 📌 Key Fixes & Enhancements (v26.11.10):
-> - 🔐 **Facebook E2EE Decryption Recovery (`code=2`)**: Automatically repairs stale peer Signal sessions on `UndecryptableMessage` / `IdentityChange`, resets corrupt device state on `LoggedOut` / repeated failures, and exposes Boss-only `fb:resetE2EE`.
-> - 📎 **Facebook File Sending Fixes**: Correctly classifies cutover 1:1 E2EE threads and switches REST `1545012` / disabled errors to E2EE, uses authoritative `image_id`/`video_id`/`audio_id`/`file_id` metadata kinds, supports broad safe file extensions up to 25 MiB, auto-refreshes `fb_dtsg` on auth expiry, and logs full failure details.
-> - 🎨 **LINE Stickers & Web UI Connection Sync**: Renders official LINE sticker CDN assets cleanly and keeps LINE account connection status synchronized between Electron & Web UI.
-> - 🔹 **Includes all v26.11.9 & v26.11.8 highlights**: Zalo & Facebook realtime socket/MQTT reliability, file transfer `403` fix, AI Response Length Control & Security Headers.
+> ### 📌 Key New Features & Enhancements (v26.12.0):
+> - 📞 **Zalo 1-1 Voice & Video Calls + 2-Way Call Recording**: Corner incoming call popup, WebAudio ringtone, local 2-way audio recording (mic + remote speaker), in-app Call History playback, and Boss-controlled Employee call permissions.
+> - 💬 **New Channel — Personal WhatsApp (Multi-Device)**: Pure-Go `whatsmeow` bridge supporting QR code & 8-char Phone Pairing Code login, DM/group messaging, images/videos/audio/files, reactions, revoke, per-account proxy, and CRM campaigns.
+> - 🤖 **SEN MCP Server (Streamable HTTP `/mcp` & Stdio Bridge)**: 30 MCP tools, 3 Resources & 3 Prompts with multi-layer security and 1-click config copy for Cursor, Claude Desktop, Windsurf, Antigravity & Claude Code.
+> - 🛡️ **Privacy, Chat Productivity & CRM/POS Upgrades**: Privacy Screen (`Ctrl+Shift+H`), Hide Seen/Typing, Conversation Notes (`Ctrl+N`) + Unread Anchor, Zalo GIF (`zca-js@2.4.0`), Telegram Interactive Polls + Albums + Bot Menu, multi-channel CRM campaigns (Facebook/WhatsApp/Video/File + Auto-Label), and Vietnam 2-Level 34-Province POS address catalog.
+> - 🔒 **Security, Casso Open API v3 & FB E2EE Bridge v2.4.2 (Go 1.26.12)**: Renderer crash auto-recovery, Casso OAuth JWT v3, 5-POS cross-customer order leak filter, CSV Formula Injection guard, `unpdf` document extraction, and full per-account proxy enforcement for Facebook E2EE.
 
 ---
 
@@ -55,41 +56,41 @@ CRM · Marketing · ERP · POS · Workflow · AI Assistant — all in one unifie
 <tr>
 <td align="center" width="50%">
 
-<a href="https://github.com/acenguyen0210/SEN-Workflow/releases/latest/download/SEN-Workflow-Setup-26.11.10.exe">
-<img src="https://img.shields.io/badge/🪟_Windows_10/11-v26.11.10-0078d4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows" />
+<a href="https://github.com/acenguyen0210/SEN-Workflow/releases/latest/download/SEN-Workflow-Setup-26.12.0.exe">
+<img src="https://img.shields.io/badge/🪟_Windows_10/11-v26.12.0-0078d4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows" />
 </a>
 
-<big><strong>SEN-Workflow-Setup-26.11.10.exe</strong></big>
+<big><strong>SEN-Workflow-Setup-26.12.0.exe</strong></big>
 
 </td>
 <td align="center" width="50%">
 
-<a href="https://github.com/acenguyen0210/SEN-Workflow/releases/latest/download/SEN-Workflow-26.11.10-arm64.dmg">
-<img src="https://img.shields.io/badge/🍎_macOS_M1+-v26.11.10-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Download macOS Apple Silicon" />
+<a href="https://github.com/acenguyen0210/SEN-Workflow/releases/latest/download/SEN-Workflow-26.12.0-arm64.dmg">
+<img src="https://img.shields.io/badge/🍎_macOS_M1+-v26.12.0-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Download macOS Apple Silicon" />
 </a>
 
-<big><strong>SEN-Workflow-26.11.10-arm64.dmg</strong></big>
+<big><strong>SEN-Workflow-26.12.0-arm64.dmg</strong></big>
 
 </td>
 </tr>
 <tr>
 <td align="center" width="50%">
 
-<a href="https://github.com/acenguyen0210/SEN-Workflow/releases/latest/download/SEN-Workflow-26.11.10.AppImage">
-<img src="https://img.shields.io/badge/🐧_Ubuntu_Linux-v26.11.10-e95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Download Ubuntu" />
+<a href="https://github.com/acenguyen0210/SEN-Workflow/releases/latest/download/SEN-Workflow-26.12.0.AppImage">
+<img src="https://img.shields.io/badge/🐧_Ubuntu_Linux-v26.12.0-e95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Download Ubuntu" />
 </a>
 
-<big><strong>SEN-Workflow-26.11.10.AppImage</strong></big><br>
+<big><strong>SEN-Workflow-26.12.0.AppImage</strong></big><br>
 <big>works on any distro - <code>chmod +x</code> & run</big>
 
 </td>
 <td align="center" width="50%">
 
-<a href="https://github.com/acenguyen0210/SEN-Workflow/releases/latest/download/SEN-Workflow-26.11.10.dmg">
-<img src="https://img.shields.io/badge/🍎_macOS_Intel-v26.11.10-555555?style=for-the-badge&logo=apple&logoColor=white" alt="Download macOS Intel" />
+<a href="https://github.com/acenguyen0210/SEN-Workflow/releases/latest/download/SEN-Workflow-26.12.0.dmg">
+<img src="https://img.shields.io/badge/🍎_macOS_Intel-v26.12.0-555555?style=for-the-badge&logo=apple&logoColor=white" alt="Download macOS Intel" />
 </a>
 
-<big><strong>SEN-Workflow-26.11.10.dmg</strong></big>
+<big><strong>SEN-Workflow-26.12.0.dmg</strong></big>
 
 </td>
 </tr>

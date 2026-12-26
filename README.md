@@ -9,12 +9,12 @@
 # SEN-Workflow
 
 **SEN – Smart Enterprise Network · Kết nối công việc – Kiến tạo giá trị**<br>
-*Nền tảng quản trị công việc và quy trình thông minh đa kênh (Zalo, Facebook, Telegram, LINE)*<br>
+*Nền tảng quản trị công việc và quy trình thông minh đa kênh (Zalo, Facebook, Telegram, WhatsApp, LINE, WeChat)*<br>
 Tích hợp CRM · MARKETING · ERP · POS · Workflow · Trợ lý AI - vận hành tập trung trong một app duy nhất
 
 [🇬🇧 English](./README.en.md)
 
-![Version](https://img.shields.io/badge/version-26.11.10-22c55e)
+![Version](https://img.shields.io/badge/version-26.12.0-22c55e)
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux%20%7C%20Ubuntu-3b82f6)
 ![Electron](https://img.shields.io/badge/Electron-41-47848f?logo=electron&logoColor=white)
 ![React](https://img.shields.io/badge/React-18-61dafb?logo=react&logoColor=white)
@@ -39,11 +39,12 @@ Tích hợp CRM · MARKETING · ERP · POS · Workflow · Trợ lý AI - vận h
 ---
 
 > [!NOTE]
-> ### 📌 Các tính năng & bản vá mới (v26.11.10):
-> - 🔐 **Tự phục hồi giải mã Facebook E2EE (`code=2`)**: Tự động sửa phiên Signal/IdentityChange cho hội thoại 1:1 bị kẹt giải mã tin nhắn bạn bè gửi đến, xử lý `LoggedOut` sạch và hỗ trợ đặt lại E2EE (`fb:resetE2EE`).
-> - 📎 **Sửa triệt để gửi file qua Facebook**: Nhận diện đúng hội thoại 1:1 đã nâng cấp E2EE, map chuẩn `image_id`/`video_id`/`audio_id`/`file_id`, mở rộng định dạng tài liệu/bản vẽ an toàn tới 25 MiB, tự làm mới `fb_dtsg` và log chi tiết lỗi gửi tệp.
-> - 🎨 **Hiển thị Sticker LINE & Trạng thái Web UI**: Hiển thị đầy đủ Sticker LINE từ CDN và đồng bộ chính xác trạng thái kết nối LINE qua Web Employee / Socket.IO.
-> - 🔹 **Kế thừa toàn bộ bản vá v26.11.9 & v26.11.8**: Chống mất nhận tin ngầm Zalo/Facebook (`stale_socket`, `ERROR_QUEUE_OVERFLOW`), sửa lỗi tải/mở file `403`, AI Response Length Control và Security Headers.
+> ### 📌 Các tính năng & bản vá mới (v26.12.0):
+> - 📞 **Gọi thoại & Video 1-1 Zalo Desktop + Ghi âm 2 chiều**: Popup cuộc gọi đến góc màn hình, chuông gọi, ghi âm 2 chiều cục bộ (micro + loa), lịch sử nghe lại trực tiếp và phân quyền gọi cho Nhân viên.
+> - 💬 **Kênh mới WhatsApp Cá nhân (Multi-Device)**: Kết nối đa tài khoản bằng Quét mã QR hoặc Mã liên kết 8 ký tự theo SĐT, hỗ trợ chat cá nhân/nhóm, gửi ảnh/video/tệp/audio, cảm xúc, thu hồi, proxy riêng và Chiến dịch CRM.
+> - 🤖 **SEN MCP Server (Streamable HTTP `/mcp` & Stdio Bridge)**: 30 công cụ chuẩn MCP, 3 Resources & 3 Prompts kết nối 1 chạm với Cursor, Claude Desktop, Windsurf, Antigravity & Claude Code.
+> - 🛡️ **Trải nghiệm Chat & CRM/POS toàn diện**: Privacy Screen (`Ctrl+Shift+H`), Ẩn Đã xem / Đang gõ, Ghi chú hội thoại (`Ctrl+N`) + Neo chưa đọc, Zalo GIF (`zca-js@2.4.0`), Telegram Bình chọn tương tác + Album + Menu Bot, Chiến dịch CRM Facebook/WhatsApp/Video/File + Tự gắn nhãn, Địa chỉ POS 2 cấp 34 tỉnh/thành.
+> - 🔒 **Bảo mật, Casso Open API v3 & FB E2EE Bridge v2.4.2 (Go 1.26.12)**: Tự phục hồi cửa sổ khi crash, Casso OAuth JWT v3, chống lộ đơn chéo 5 POS, chống CSV Formula Injection, đọc PDF `unpdf` và proxy xuyên suốt cho Facebook E2EE.
 
 ---
 
@@ -55,41 +56,41 @@ Tích hợp CRM · MARKETING · ERP · POS · Workflow · Trợ lý AI - vận h
 <tr>
 <td align="center" width="50%">
 
-<a href="https://github.com/acenguyen0210/SEN-Workflow/releases/latest/download/SEN-Workflow-Setup-26.11.10.exe">
-<img src="https://img.shields.io/badge/🪟_Windows_10/11-v26.11.10-0078d4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows" />
+<a href="https://github.com/acenguyen0210/SEN-Workflow/releases/latest/download/SEN-Workflow-Setup-26.12.0.exe">
+<img src="https://img.shields.io/badge/🪟_Windows_10/11-v26.12.0-0078d4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows" />
 </a>
 
-<big><strong>SEN-Workflow-Setup-26.11.10.exe</strong></big>
+<big><strong>SEN-Workflow-Setup-26.12.0.exe</strong></big>
 
 </td>
 <td align="center" width="50%">
 
-<a href="https://github.com/acenguyen0210/SEN-Workflow/releases/latest/download/SEN-Workflow-26.11.10-arm64.dmg">
-<img src="https://img.shields.io/badge/🍎_macOS_M1+-v26.11.10-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Download macOS Apple Silicon" />
+<a href="https://github.com/acenguyen0210/SEN-Workflow/releases/latest/download/SEN-Workflow-26.12.0-arm64.dmg">
+<img src="https://img.shields.io/badge/🍎_macOS_M1+-v26.12.0-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Download macOS Apple Silicon" />
 </a>
 
-<big><strong>SEN-Workflow-26.11.10-arm64.dmg</strong></big>
+<big><strong>SEN-Workflow-26.12.0-arm64.dmg</strong></big>
 
 </td>
 </tr>
 <tr>
 <td align="center" width="50%">
 
-<a href="https://github.com/acenguyen0210/SEN-Workflow/releases/latest/download/SEN-Workflow-26.11.10.AppImage">
-<img src="https://img.shields.io/badge/🐧_Ubuntu_Linux-v26.11.10-e95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Download Ubuntu" />
+<a href="https://github.com/acenguyen0210/SEN-Workflow/releases/latest/download/SEN-Workflow-26.12.0.AppImage">
+<img src="https://img.shields.io/badge/🐧_Ubuntu_Linux-v26.12.0-e95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Download Ubuntu" />
 </a>
 
-<big><strong>SEN-Workflow-26.11.10.AppImage</strong></big><br>
+<big><strong>SEN-Workflow-26.12.0.AppImage</strong></big><br>
 <big>chạy mọi distro - <code>chmod +x</code> là dùng được</big>
 
 </td>
 <td align="center" width="50%">
 
-<a href="https://github.com/acenguyen0210/SEN-Workflow/releases/latest/download/SEN-Workflow-26.11.10.dmg">
-<img src="https://img.shields.io/badge/🍎_macOS_Intel-v26.11.10-555555?style=for-the-badge&logo=apple&logoColor=white" alt="Download macOS Intel" />
+<a href="https://github.com/acenguyen0210/SEN-Workflow/releases/latest/download/SEN-Workflow-26.12.0.dmg">
+<img src="https://img.shields.io/badge/🍎_macOS_Intel-v26.12.0-555555?style=for-the-badge&logo=apple&logoColor=white" alt="Download macOS Intel" />
 </a>
 
-<big><strong>SEN-Workflow-26.11.10.dmg</strong></big>
+<big><strong>SEN-Workflow-26.12.0.dmg</strong></big>
 
 </td>
 </tr>
