@@ -14,7 +14,7 @@ Tích hợp CRM · MARKETING · ERP · POS · Workflow · Trợ lý AI - vận h
 
 [🇬🇧 English](./README.en.md)
 
-![Version](https://img.shields.io/badge/version-26.12.1-22c55e)
+![Version](https://img.shields.io/badge/version-26.12.2-22c55e)
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux%20%7C%20Ubuntu-3b82f6)
 ![Electron](https://img.shields.io/badge/Electron-41-47848f?logo=electron&logoColor=white)
 ![React](https://img.shields.io/badge/React-18-61dafb?logo=react&logoColor=white)
@@ -39,7 +39,8 @@ Tích hợp CRM · MARKETING · ERP · POS · Workflow · Trợ lý AI - vận h
 ---
 
 > [!NOTE]
-> ### 📌 Các tính năng & bản vá mới (v26.12.1):
+> ### 📌 Các tính năng & bản vá mới (v26.12.2):
+> - 🎬 **Gửi video Zalo dung lượng lớn (>100 MB) ổn định (v26.12.2)**: Hỗ trợ upload phân đoạn 8 MB cho Web/Desktop Nhân viên (vượt giới hạn body 100 MB của Cloudflare Tunnel), keepalive chống HTTP 524, streaming chunked upload lên Zalo kèm tự fallback gửi dạng tệp khi Zalo chặn video trực tiếp >100 MB.
 > - 🐛 **Bản vá nóng (v26.12.1)**: Khắc phục triệt để lỗi trắng giao diện khi bấm mở cuộc trò chuyện bất kỳ trên v26.12.0 (sửa thứ tự React Hooks tại `ChatWindow` & `TelegramPollBubble`).
 > - 📞 **Gọi thoại & Video 1-1 Zalo Desktop + Ghi âm 2 chiều**: Popup cuộc gọi đến góc màn hình, chuông gọi, ghi âm 2 chiều cục bộ (micro + loa), lịch sử nghe lại trực tiếp và phân quyền gọi cho Nhân viên.
 > - 💬 **Kênh mới WhatsApp Cá nhân (Multi-Device)**: Kết nối đa tài khoản bằng Quét mã QR hoặc Mã liên kết 8 ký tự theo SĐT, hỗ trợ chat cá nhân/nhóm, gửi ảnh/video/tệp/audio, cảm xúc, thu hồi, proxy riêng và Chiến dịch CRM.
@@ -57,41 +58,41 @@ Tích hợp CRM · MARKETING · ERP · POS · Workflow · Trợ lý AI - vận h
 <tr>
 <td align="center" width="50%">
 
-<a href="https://github.com/acenguyen0210/SEN-Workflow/releases/latest/download/SEN-Workflow-Setup-26.12.1.exe">
-<img src="https://img.shields.io/badge/🪟_Windows_10/11-v26.12.1-0078d4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows" />
+<a href="https://github.com/acenguyen0210/SEN-Workflow/releases/latest/download/SEN-Workflow-Setup-26.12.2.exe">
+<img src="https://img.shields.io/badge/🪟_Windows_10/11-v26.12.2-0078d4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Windows" />
 </a>
 
-<big><strong>SEN-Workflow-Setup-26.12.1.exe</strong></big>
+<big><strong>SEN-Workflow-Setup-26.12.2.exe</strong></big>
 
 </td>
 <td align="center" width="50%">
 
-<a href="https://github.com/acenguyen0210/SEN-Workflow/releases/latest/download/SEN-Workflow-26.12.1-arm64.dmg">
-<img src="https://img.shields.io/badge/🍎_macOS_M1+-v26.12.1-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Download macOS Apple Silicon" />
+<a href="https://github.com/acenguyen0210/SEN-Workflow/releases/latest/download/SEN-Workflow-26.12.2-arm64.dmg">
+<img src="https://img.shields.io/badge/🍎_macOS_M1+-v26.12.2-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Download macOS Apple Silicon" />
 </a>
 
-<big><strong>SEN-Workflow-26.12.1-arm64.dmg</strong></big>
+<big><strong>SEN-Workflow-26.12.2-arm64.dmg</strong></big>
 
 </td>
 </tr>
 <tr>
 <td align="center" width="50%">
 
-<a href="https://github.com/acenguyen0210/SEN-Workflow/releases/latest/download/SEN-Workflow-26.12.1.AppImage">
-<img src="https://img.shields.io/badge/🐧_Ubuntu_Linux-v26.12.1-e95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Download Ubuntu" />
+<a href="https://github.com/acenguyen0210/SEN-Workflow/releases/latest/download/SEN-Workflow-26.12.2.AppImage">
+<img src="https://img.shields.io/badge/🐧_Ubuntu_Linux-v26.12.2-e95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Download Ubuntu" />
 </a>
 
-<big><strong>SEN-Workflow-26.12.1.AppImage</strong></big><br>
+<big><strong>SEN-Workflow-26.12.2.AppImage</strong></big><br>
 <big>chạy mọi distro - <code>chmod +x</code> là dùng được</big>
 
 </td>
 <td align="center" width="50%">
 
-<a href="https://github.com/acenguyen0210/SEN-Workflow/releases/latest/download/SEN-Workflow-26.12.1.dmg">
-<img src="https://img.shields.io/badge/🍎_macOS_Intel-v26.12.1-555555?style=for-the-badge&logo=apple&logoColor=white" alt="Download macOS Intel" />
+<a href="https://github.com/acenguyen0210/SEN-Workflow/releases/latest/download/SEN-Workflow-26.12.2.dmg">
+<img src="https://img.shields.io/badge/🍎_macOS_Intel-v26.12.2-555555?style=for-the-badge&logo=apple&logoColor=white" alt="Download macOS Intel" />
 </a>
 
-<big><strong>SEN-Workflow-26.12.1.dmg</strong></big>
+<big><strong>SEN-Workflow-26.12.2.dmg</strong></big>
 
 </td>
 </tr>
